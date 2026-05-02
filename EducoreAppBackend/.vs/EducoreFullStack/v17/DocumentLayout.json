@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\lecturercoursecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\lecturercoursecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\lecturercourseupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\lecturercourseupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\adminitrators\\lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\adminitrators\\lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\adminitrators\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\adminitrators\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\data\\educoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:data\\educoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Controllers\\LecturerCourseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:Controllers\\LecturerCourseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|c:\\users\\thabiso\\source\\repos\\educoreappfullstack\\educoreappbackend\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\studentcoursereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\studentcoursereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\lecturercoursereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\lecturercoursereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\models\\adminitrators\\lecturercourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA43660-670E-4C74-ACED-DAE376F2A2BE}|EducoreFullStack.csproj|solutionrelative:models\\adminitrators\\lecturercourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:59:17.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LecturerCourseController.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Controllers\\LecturerCourseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LecturerCourseController.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Controllers\\LecturerCourseController.cs",
+              "RelativeToolTip": "Controllers\\LecturerCourseController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAkAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:16:18.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EducoreDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Data\\EducoreDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\EducoreDbContext.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Data\\EducoreDbContext.cs",
+              "RelativeToolTip": "Data\\EducoreDbContext.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAAAE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:03:54.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\Adminitrators\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Adminitrators\\Course.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\Adminitrators\\Course.cs",
+              "RelativeToolTip": "Models\\Adminitrators\\Course.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:12:03.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lecturer.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\Adminitrators\\Lecturer.cs",
+              "RelativeDocumentMoniker": "Models\\Adminitrators\\Lecturer.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\Adminitrators\\Lecturer.cs",
+              "RelativeToolTip": "Models\\Adminitrators\\Lecturer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:09:10.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LecturerCourseUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\LecturerCourseUpdateDto.cs",
+              "RelativeDocumentMoniker": "Models\\LecturerCourseUpdateDto.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\LecturerCourseUpdateDto.cs",
+              "RelativeToolTip": "Models\\LecturerCourseUpdateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:01:48.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LecturerCourseCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\LecturerCourseCreateDto.cs",
+              "RelativeDocumentMoniker": "Models\\LecturerCourseCreateDto.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\LecturerCourseCreateDto.cs",
+              "RelativeToolTip": "Models\\LecturerCourseCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:00:32.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LecturerCourseReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\LecturerCourseReadDto.cs",
+              "RelativeDocumentMoniker": "Models\\LecturerCourseReadDto.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\LecturerCourseReadDto.cs",
+              "RelativeToolTip": "Models\\LecturerCourseReadDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:58:43.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentCourseReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\StudentCourseReadDto.cs",
+              "RelativeDocumentMoniker": "Models\\StudentCourseReadDto.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\StudentCourseReadDto.cs",
+              "RelativeToolTip": "Models\\StudentCourseReadDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:57:58.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LecturerCourse.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\Adminitrators\\LecturerCourse.cs",
+              "RelativeDocumentMoniker": "Models\\Adminitrators\\LecturerCourse.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Models\\Adminitrators\\LecturerCourse.cs",
+              "RelativeToolTip": "Models\\Adminitrators\\LecturerCourse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:50:46.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\THABISO\\source\\repos\\EducoreAppFullStack\\EducoreAppBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:41:34.69Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
